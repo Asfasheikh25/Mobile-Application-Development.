@@ -1,0 +1,9 @@
+<resources>
+    <color name="primary">#4CAF50</color> <!-- Green -->
+    <color name="primaryDark">#388E3C</color>
+    <color name="accent">#FFC107</color> <!-- Yellow -->
+    <color name="background">#F5F5F5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="textColor">#212121</color>
+</resources>
